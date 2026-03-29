@@ -1,0 +1,19 @@
+<ContentPage
+    x:Class="ContactManager.Views.ContactDetailsPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="Contact Details">
+
+    <VerticalStackLayout Padding="20" Spacing="12">
+        <Entry Text="{Binding Name}" IsReadOnly="{Binding IsEditing, Converter={StaticResource InverseBoolConverter}}" />
+        <Entry Text="{Binding Email}" IsReadOnly="{Binding IsEditing, Converter={StaticResource InverseBoolConverter}}" />
+        <Entry Text="{Binding PhoneNumber}" IsReadOnly="{Binding IsEditing, Converter={StaticResource InverseBoolConverter}}" />
+        <Editor Text="{Binding Description}" IsReadOnly="{Binding IsEditing, Converter={StaticResource InverseBoolConverter}}" />
+
+        <HorizontalStackLayout Spacing="10">
+            <Button Text="Edit" Command="{Binding EnableEditCommand}" />
+            <Button Text="Save" Command="{Binding SaveContactCommand}" />
+            <Button Text="Back" Command="{Binding BackToContactsCommand}" />
+        </HorizontalStackLayout>
+    </VerticalStackLayout>
+</ContentPage>

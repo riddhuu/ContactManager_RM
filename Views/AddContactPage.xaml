@@ -1,0 +1,15 @@
+<ContentPage
+    x:Class="ContactManager.Views.AddContactPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="Add Contact">
+
+    <VerticalStackLayout Padding="20" Spacing="12">
+        <Entry Placeholder="Name" Text="{Binding Name}" />
+        <Entry Placeholder="Email" Text="{Binding Email}" Keyboard="Email" />
+        <Entry Placeholder="Phone Number" Text="{Binding PhoneNumber}" Keyboard="Telephone" />
+        <Editor Placeholder="Description" Text="{Binding Description}" AutoSize="TextChanges" />
+
+        <Button Text="Save" Command="{Binding SaveContactCommand}" />
+    </VerticalStackLayout>
+</ContentPage>
